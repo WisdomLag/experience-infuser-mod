@@ -1,0 +1,49 @@
+# Gradle / Architectury
+.gradle/
+/build/
+/*/build/
+
+# Minecraft dev runs (worlds, logs, configs, crash reports)
+/run/
+/*/run/
+
+# Local reference data (Minecraft assets/data), not part of the mod
+/ogmc/
+
+# IntelliJ IDEA
+.idea/*
+!.idea/codeStyles/
+*.iml
+*.ipr
+*.iws
+/out/
+/*/out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+/bin/
+/*/bin/
+
+# VS Code
+.vscode/
+
+# Fleet / Kotlin
+.fleet/
+.kotlin/
+
+# Data generator cache
+**/src/generated/**/.cache/
+
+# JVM crash dumps and logs
+hs_err_pid*.log
+replay_pid*.log
+*.hprof
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
