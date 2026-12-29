@@ -1,4 +1,4 @@
-package dev.wisdomlag.render;
+package dev.wisdomlag.experienceinfuser.render;
 
 import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import com.mojang.blaze3d.vertex.VertexFormat;

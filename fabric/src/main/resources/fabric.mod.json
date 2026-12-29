@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "id": "experience_infuser",
   "version": "${version}",
-  "name": "Experience Infuser",
-  "description": "This is an example description! Tell everyone what your mod is about!",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
   "authors": [
-    "Me!"
+    "${authors}"
   ],
   "contact": {
-    "homepage": "https://fabricmc.net/",
-    "sources": "https://github.com/FabricMC/fabric-example-mod"
+    "homepage": "",
+    "sources": ""
   },
-  "license": "CC0-1.0",
+  "license": "MIT",
   "icon": "assets/experience_infuser/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
-      "dev.wisdomlag.fabric.ExperienceInfuserModFabric"
+      "dev.wisdomlag.experienceinfuser.fabric.ExperienceInfuserModFabric"
     ],
     "client": [
-      "dev.wisdomlag.fabric.client.ExperienceInfuserModFabricClient"
+      "dev.wisdomlag.experienceinfuser.fabric.client.ExperienceInfuserModFabricClient"
     ]
   },
   "mixins": [
@@ -27,13 +27,10 @@
   ],
   "depends": {
     "fabricloader": ">=0.20.1",
-    "minecraft": "~1.20.1",
+    "minecraft": "1.20.1",
     "java": ">=17",
     "architectury": ">=9.2.14",
     "fabric-api": "*"
-  },
-  "suggests": {
-    "another-mod": "*"
   },
   "accessWidener": "experience_infuser.accesswidener"
 }

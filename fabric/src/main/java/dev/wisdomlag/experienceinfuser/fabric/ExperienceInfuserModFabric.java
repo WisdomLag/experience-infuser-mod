@@ -1,8 +1,8 @@
-package dev.wisdomlag.fabric;
+package dev.wisdomlag.experienceinfuser.fabric;
 
 import net.fabricmc.api.ModInitializer;
 
-import dev.wisdomlag.ExperienceInfuserMod;
+import dev.wisdomlag.experienceinfuser.ExperienceInfuserMod;
 
 public final class ExperienceInfuserModFabric implements ModInitializer {
     @Override

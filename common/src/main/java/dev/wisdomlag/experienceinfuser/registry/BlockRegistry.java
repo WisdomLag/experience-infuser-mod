@@ -1,9 +1,9 @@
-package dev.wisdomlag.registry;
+package dev.wisdomlag.experienceinfuser.registry;
 
 import dev.architectury.registry.registries.DeferredRegister;
 import dev.architectury.registry.registries.RegistrySupplier;
-import dev.wisdomlag.ExperienceInfuserMod;
-import dev.wisdomlag.block.ExperienceInfuserBlock;
+import dev.wisdomlag.experienceinfuser.ExperienceInfuserMod;
+import dev.wisdomlag.experienceinfuser.block.ExperienceInfuserBlock;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;

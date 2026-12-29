@@ -1,14 +1,14 @@
-package dev.wisdomlag.registry;
+package dev.wisdomlag.experienceinfuser.registry;
 
 import dev.architectury.registry.registries.DeferredRegister;
 import dev.architectury.registry.registries.RegistrySupplier;
-import dev.wisdomlag.ExperienceInfuserMod;
+import dev.wisdomlag.experienceinfuser.ExperienceInfuserMod;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 
-import static dev.wisdomlag.registry.BlockRegistry.EXPERIENCE_INFUSER;
+import static dev.wisdomlag.experienceinfuser.registry.BlockRegistry.EXPERIENCE_INFUSER;
 
 public class ItemRegistry {
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ExperienceInfuserMod.ID, Registries.ITEM);

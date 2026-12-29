@@ -8,6 +8,14 @@ architectury {
     minecraft = project.minecraft_version
 }
 
+// Values from gradle.properties inserted into each loader's metadata files.
+ext.modMetadata = [
+        version        : project.mod_version,
+        mod_name       : project.mod_name,
+        mod_description: project.mod_description,
+        authors        : project.authors
+]
+
 allprojects {
     group = rootProject.maven_group
     version = rootProject.mod_version

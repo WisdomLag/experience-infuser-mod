@@ -1,10 +1,13 @@
-package dev.wisdomlag.forge;
+package dev.wisdomlag.experienceinfuser.forge;
 
 import dev.architectury.platform.forge.EventBuses;
+import dev.architectury.utils.Env;
+import dev.architectury.utils.EnvExecutor;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 
-import dev.wisdomlag.ExperienceInfuserMod;
+import dev.wisdomlag.experienceinfuser.ExperienceInfuserMod;
+import dev.wisdomlag.experienceinfuser.ExperienceInfuserModClient;
 
 @Mod(ExperienceInfuserMod.ID)
 public final class ExperienceInfuserModForge {
@@ -14,5 +17,8 @@ public final class ExperienceInfuserModForge {
 
         // Run our common setup.
         ExperienceInfuserMod.init();
+
+        // Run client-only setup; the nested lambda keeps client classes off dedicated servers.
+        EnvExecutor.runInEnv(Env.CLIENT, () -> ExperienceInfuserModClient::init);
     }
 }
